@@ -1,0 +1,38 @@
+Kubernetes:
+ 1. What happens when u do kubectl apply -f pod.yaml . Entire flow
+ 2. What are static pods.
+ 3. How are the services on master node are deployed.
+ 4. Tell me how statefulsets scale and downscale.
+ 5. Difference between deployments and replica sets
+ 6. If there are 10 pods and 5 nodes. How do you make sure exactly two pods are on each node.
+ 7. How do you maintain HA for ur cluster and ur pods.
+ 8. There are n number of pods running on a node. And node has disk pressure / memory pressure. How do you keep certain important pods running on the node. Making sure non priority ones are evicted.
+ 9. When image is updated in the docker container registry. Pod is already running with the same version tag. And u pushed new image. Will the new image be pulled on to the cluster or what happens.?
+ 10. Any manual draining of the nodes should not bring down my service. What can I do to acheieve it.
+ 11. Is there any limit on the size of configMap and secrets. If so why is it ? And what is it?
+ 12. How does one pod communicate to other pod.
+ 13. How does one pod communicate to another service entire flow.
+ 14. How a pod is allocated an ip ?
+ 15. What happens when no service account is attached to the pod.
+ 16. How is pod authenticated to api server.
+ 17. What happens when etcd is down.
+ 18. Is it possible to run k8’s without a scheduler.
+ 19. How does k8 decide what node that pod goes to?
+ 20. What are taints and tolerances.
+ 21. In cloud master node is in amazon's managed vpc. How is master node able to connect to the worker node vice versa. To keep in sync
+ 22. What is PDB
+ 23. What is priority classes.
+ 24. What are csi ?
+ 25. What is cni ?
+ 26. What happens when all the ips in the vpc are exhausted and u have pods to schedule.
+ 27. What is prefix delegation ? What its use ?
+ 28. How can u make sure the pod to pod communication is fast when there are huge number of pods in the cluster.
+ 29. What is difference between replica sets and replica controller.
+ 30. What are the different types of update strategies in k8’s
+ 31. What is an daemonset ? What are it uses ? Example of a daemon set in the master node and worker node components.
+ 32. What is responsible  of the network on the pods. Is it the cni or kubeproxy. When proxy comes in play and when does cni comes in play.
+ 33. What are CRD's
+ 34. How does k8’s know the deployment template is right ?
+ 35. Pod to pod communication ? How ? The flow ?
+ 36. What are pvc, pv and sc ?
+ 37. What are retain policies and what are their uses ?

@@ -1,0 +1,34 @@
+Questions
+ 
+ Terraform :
+ 1. You do not want terraform to no longer manage ur infrastructure. how would you do that.?
+ 2. Terraform is slow in creating resources. How to debug.
+ 3. What is meta argument in terraform ?
+ 4. Difference between for_each and count and what to use when ?
+ 5. What is provisioner block ? What's its use.
+ 6. U have lost ur terraform state file . What to do ?
+ 7. U Have created a resource in cloud. Can u manage again it with the terraform
+ 8. When would change modules / when would you update modules.
+ 9. What is terraform state lock ?
+ 10. What happens when there is no state lock in terraform
+ 11. Lets say u have vpc created in one terraform module and in other u have to pass this vpc id to create a machine how would you do it ?
+ 12. What is alias in terraform
+ 13. Which is better terraform or CFT or ARM why and which one would you prefer.
+ 14. How to do you configure backend in the terraform. Would you use dynamo db still ? Or is there any option?
+ 15. There is a list of terraform resources you want only one to be deleted / updated how do you do it ?
+ 16. I want to recreate only one particular resource every time I run terraform apply. How to do that ?
+ 17. Where are the terraform modules stored?
+ 18. Lets say I want to update the plugin for the terraform what command to use. (Terraform init —upgrade)
+ 19. How many way u can declare a terraform variables what is the order of priority.
+ 20. What does terraform refresh do? And what is recommended by terraform when it comes to terraform refresh
+ 21. There are changes in the terraform template. But I want terraform to ignore changes how to do it ?
+ 22. What are life cycles block in terraform
+ 23. What are triggers in terraform ?
+ 24. You want to create resources with how do you do it ? Step by step (terraform into, plan, apply, destroy)
+ 25. What is terraform kitchen?
+ 26. How do you detect drift and what would do inorder to remove the drift or lets say u want to keep the drift.
+ 27.  What are the different Terraform log levels and how can you store Terraform logs?
+ 28.  If you are given a directory that contains a Terraform state file, how will you know what resources were created?
+ 29.  You changed the backend from local to S3. How do you migrate the existing state to the new backend?
+ 30. What is a null_resource and when would you use it?
+ 31. What are remote-exec and local-exec provisioners?
