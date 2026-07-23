@@ -36,3 +36,4 @@ Kubernetes:
  35. Pod to pod communication ? How ? The flow ?
  36. What are pvc, pv and sc ?
  37. What are retain policies and what are their uses ?
+ 38. what is quality of services for pods ? (https://kubernetes.io/docs/concepts/workloads/pods/pod-qos/)
