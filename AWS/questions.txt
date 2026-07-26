@@ -1,0 +1,21 @@
+AWS Questions 
+1. Can we extend already existing subnet range ? 
+2. How do you connect two private ec2 instances in two different vpc’s via private link ? 
+3. What are the types of DNS records ? Name them ? 
+4. How do you keep pods HA for sure (combination of AWS and k8s , AWS will not guarantee nodes HA i.e if ur cluster is two nodes and aws asks two subnets. It doesn’t mean or guarantee the two nodes will be deployed in two different AZs / Subnets)
+5. How does ur pod will be able to access S3 bucket without creds. 
+6. How do you design a three tier application securely over the AWS. 
+7. Explain ALB and NLB, which works with what protocol
+8. Target groups and listener rules explain for ALB ? 
+9. What are NACL and what are SG’s how does each differ from each ? 
+10. Can we have multiple routes to same subnet ? Reason if yes reason if not ? 
+11. Can we have multiple NACL’s for the same subnet ? 
+12. What is SSM ? How many types are there ? 
+13. S3 life cycle policies ? 
+14. Define the heirarchy for the vpcs, regions, subnets and AZ’s
+15. When does we use a private NAT and a public NAT. 
+16. Where is NAT deployed public or the private subnet. 
+17. If the NAT deployed subnet is gone. Will we be able to connect to internet? 
+18. How do you configure the S3 to transfer data via privately ? 
+19. What is prefix deligation in the EKS (k8s and AWS combined)? 
+20. When we use lambda and when not to use lambda? 
