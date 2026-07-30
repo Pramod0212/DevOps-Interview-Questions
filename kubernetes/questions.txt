@@ -37,3 +37,25 @@ Kubernetes:
  36. What are pvc, pv and sc ?
  37. What are retain policies and what are their uses ?
  38. what is quality of services for pods ? (https://kubernetes.io/docs/concepts/workloads/pods/pod-qos/)
+What are your responsibilities at DP World?
+Explain Kubernetes components.
+How does HPA work?
+HPA triggered and scaled to 20 replicas, but users are still facing latency. How do you troubleshoot?
+How do you troubleshoot application latency without New Relic?
+How do you identify external users accessing APIs through Kubernetes Ingress? Explain the complete request flow.
+Explain the complete API request flow from the user to the application in Kubernetes.
+Explain Blue-Green deployment.
+How do you design a reusable Helm chart for multiple environments?
+A critical production Helm deployment is stuck in "Pending Upgrade". How do you troubleshoot and recover?
+Difference between Terraform count and for_each.
+How do you safely manage Terraform in production?
+What are the mandatory steps before creating an EC2 instance in AWS?
+What are the mandatory steps before creating an S3 bucket in AWS?
+Explain S3 bucket naming rules.
+Linux command to find files larger than 1GB.
+Write a program to check host connectivity.
+Explain Prometheus architecture.
+Explain Grafana architecture.
+Explain New Relic architecture.
+Difference between Prometheus, Grafana, and New Relic
+ 
